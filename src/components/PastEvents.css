@@ -1,0 +1,62 @@
+.past-events-section {
+    padding: 3rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.8;
+}
+
+.past-events-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-muted);
+    text-align: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.past-events-title::before,
+.past-events-title::after {
+    content: "";
+    height: 1px;
+    flex-grow: 1;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.past-event-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    filter: grayscale(1);
+    transition: all 0.4s ease;
+}
+
+.past-event-item:hover {
+    filter: grayscale(0);
+    opacity: 1;
+    padding-left: 0.5rem;
+}
+
+.past-event-date {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    font-family: var(--font-main);
+}
+
+.past-event-name {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.5);
+    transition: color 0.3s ease;
+}
+
+.past-event-item:hover .past-event-name {
+    color: #fff;
+}

@@ -1,0 +1,77 @@
+.dress-code-section {
+    padding: 4rem 2rem;
+    background: #000;
+}
+
+.dress-code-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.dress-code-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 3rem;
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+.dress-code-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.dress-card {
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    padding: 2.5rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+    transition: all 0.4s ease;
+    text-align: center;
+}
+
+.dress-card:hover {
+    border-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+}
+
+.dress-icon {
+    width: 30px;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0 auto 1.5rem;
+}
+
+.dress-card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+
+.dress-card-desc {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.dress-tag {
+    font-size: 0.6rem;
+    font-family: var(--font-main);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.4;
+}
+
+.dress-note {
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.3;
+    font-style: italic;
+}

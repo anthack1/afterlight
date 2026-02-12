@@ -1,0 +1,205 @@
+.events-section {
+    padding: 0rem 2rem 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.events-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 2rem;
+    color: var(--color-text-muted);
+    opacity: 0.5;
+    text-align: left;
+}
+
+.single-event-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+/* LEFT SIDE: INFO */
+.event-info-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.event-date {
+    font-size: 1.1rem;
+    background: linear-gradient(to right, #fff, #aaa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.event-main-name {
+    font-size: 4.5rem;
+    line-height: 0.9;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 2.5rem;
+    letter-spacing: -0.02em;
+    background: linear-gradient(to bottom right, #fff, #666);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.event-actions-wrapper {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.location-name {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.05em;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+}
+
+.directions-button {
+    text-decoration: none;
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.directions-button:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #fff;
+    transform: translateY(-2px);
+}
+
+/* RIGHT SIDE: IMAGE */
+.event-image-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.event-poster {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.event-poster:hover {
+    transform: scale(1.02);
+}
+
+/* Fallback Placeholder */
+.placeholder-poster {
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 3/4;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    letter-spacing: 0.3em;
+    opacity: 0.3;
+}
+
+/* BUTTONS */
+.buy-button {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+}
+
+.buy-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+}
+
+.buy-button.sold-out {
+    background: #ff4444;
+    color: #fff;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.buy-button.sold-out:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .single-event-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .event-info-side {
+        order: 2;
+        /* Image on top? Or bottom? Usually image top is better, but user said "left name, right image". On mobile standard is stack. Let's keep info top for now or let image be first? User didn't specify mobile. Let's put Image first for visual impact. */
+        align-items: center;
+        order: 1;
+        /* Actually, text first is often better for SEO/Reading, but visual... Let's stick to natural order (Text top) as per grid stack unless I change order. */
+    }
+
+    .event-image-side {
+        order: 0;
+        /* Image top */
+    }
+
+    .event-main-name {
+        font-size: 3rem;
+    }
+
+    .event-poster {
+        max-width: 300px;
+    }
+}

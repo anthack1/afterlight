@@ -1,0 +1,121 @@
+.location-section {
+    padding: 4rem 2rem;
+    background: #000;
+}
+
+.location-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.location-header {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.location-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 1rem;
+    color: var(--color-text-muted);
+}
+
+.location-tagline {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.location-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.02), transparent);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    padding: 2.5rem 2rem;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 220px;
+}
+
+.location-card.active {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.location-card:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-5px);
+}
+
+.location-badge {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    font-size: 0.55rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    padding: 0.3rem 0.6rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+}
+
+.active .location-badge {
+    background: #fff;
+    color: #000;
+}
+
+.venue-name {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.event-ref {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    letter-spacing: 0.15em;
+    margin-bottom: 1.2rem;
+}
+
+.venue-address {
+    font-size: 0.8rem;
+    opacity: 0.5;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.map-link {
+    display: inline-block;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #fff;
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    align-self: flex-start;
+    transition: all 0.3s ease;
+}
+
+.map-link:hover {
+    border-bottom-color: #fff;
+    opacity: 1;
+}
+
+.past {
+    opacity: 0.5;
+    filter: grayscale(1);
+}
+
+.past:hover {
+    opacity: 0.8;
+}

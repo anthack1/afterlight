@@ -1,0 +1,67 @@
+.glossary-section {
+    padding: 4rem 2rem;
+    background: #000;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.glossary-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.glossary-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 3rem;
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+.glossary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 4rem;
+}
+
+.glossary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+}
+
+.glossary-term {
+    font-size: 3rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    color: #fff;
+    opacity: 0.9;
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+.glossary-term::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 1px;
+    background: #fff;
+    opacity: 0.2;
+}
+
+.glossary-definition {
+    font-size: 0.95rem;
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+    .glossary-term {
+        font-size: 2rem;
+    }
+}
